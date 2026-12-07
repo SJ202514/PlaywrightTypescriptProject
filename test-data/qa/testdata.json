@@ -1,0 +1,11 @@
+{
+    "TestDataSet1":{
+        "Skill1":"Playwright Typescript",
+        "Skill2":"Playwright Java",
+        "Skill3":"Playwright Python"
+    },
+     "TestDataSet2":{
+        "Skill1":"Playwright Javascript",
+        "Skill2":"API Java"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "testDataSet1":{
+        "inputText1":"ABC Company",
+        "inputText2":"XYZ Company"
+    },
+    "testDataSet2":{
+        "inputText1":"ABCD Company",
+        "inputText2":"XYZT Company"
+    }
+
+
+}
